@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-17T04:01:17Z",
-  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T03:24:28Z",
+  "as_of": "2026-12-18",
   "days_per_month": 30.4375,
   "test": {
     "paired_bootstrap": true,
@@ -24,7 +24,7 @@
         "full_history": false
       },
       "today": {
-        "months": 7.8,
+        "months": 7.9,
         "eci_points": 14.2,
         "laggard_model": "Kimi K3.1 Pro",
         "leader_model": "GPT-6.3 Astra",
@@ -905,7 +905,7 @@
         }
       ],
       "models_scored": {
-        "laggard": 119,
+        "laggard": 120,
         "leader": 134
       },
       "trend": null
@@ -925,7 +925,7 @@
         "full_history": false
       },
       "today": {
-        "months": 7.8,
+        "months": 7.9,
         "eci_points": 14.2,
         "laggard_model": "Kimi K3.1 Pro",
         "leader_model": "GPT-6.3 Astra",
@@ -1771,7 +1771,7 @@
         }
       ],
       "models_scored": {
-        "laggard": 71,
+        "laggard": 72,
         "leader": 167
       },
       "trend": {
@@ -1818,6 +1818,7 @@
   "models": [
     {"model": "GPT-6.3 Astra", "released": "2026-12-11", "eci": 175.08, "ci_low": 171.1, "ci_high": 179.63, "organization": "OpenAI", "country": "United States of America", "open": false},
     {"model": "Muse Ember 1.1", "released": "2026-12-08", "eci": 160.25, "ci_low": 157.81, "ci_high": 162.96, "organization": "Meta AI", "country": "United States of America", "open": false},
+    {"model": "Qwen4-35B-A3B", "released": "2026-12-04", "eci": 151.21, "ci_low": 149.17, "ci_high": 153.28, "organization": "Alibaba", "country": "China", "open": true},
     {"model": "Amazon Ergo", "released": "2026-12-01", "eci": 157.71, "ci_low": 155.45, "ci_high": 160.16, "organization": "Amazon", "country": "United States of America", "open": true},
     {"model": "GLM-5.4", "released": "2026-11-23", "eci": 156.66, "ci_low": 154.61, "ci_high": 158.83, "organization": "Z.ai (Zhipu AI)", "country": "China", "open": false},
     {"model": "Inkling 2 Mini", "released": "2026-11-20", "eci": 151.55, "ci_low": 149.8, "ci_high": 153.36, "organization": "Thinking Machines", "country": "United States of America", "open": true},
