@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-25T03:59:23Z",
-  "as_of": "2026-12-25",
+  "generated_at": "2026-12-26T03:58:15Z",
+  "as_of": "2026-12-26",
   "days_per_month": 30.4375,
   "test": {
     "paired_bootstrap": true,
@@ -1921,8 +1921,8 @@
     {"model": "Claude Sonnet 5.6", "released": "2026-12-21", "eci": 168.94, "ci_low": 165.36, "ci_high": 172.79, "organization": "Anthropic", "country": "United States of America", "open": false},
     {"model": "Muse Glimmer 1.5", "released": "2026-12-18", "eci": 156.81, "ci_low": 154.58, "ci_high": 159.18, "organization": "Meta AI", "country": "United States of America", "open": true},
     {"model": "Muse Glimmer 1.5 INT4", "released": "2026-12-18", "eci": 154.76, "ci_low": 152.44, "ci_high": 157.09, "organization": "Meta AI", "country": "United States of America", "open": true},
-    {"model": "Mistral 5 Flash Preview", "released": "2026-12-17", "eci": 160.13, "ci_low": 157.7, "ci_high": 162.71, "organization": "Mistral AI,Nvidia", "country": "France,United States of America", "open": true},
-    {"model": "Mistral 5 Nano Preview", "released": "2026-12-17", "eci": 157.43, "ci_low": 155.23, "ci_high": 159.89, "organization": "Mistral AI,Nvidia", "country": "France,United States of America", "open": true},
+    {"model": "Mistral 5 Flash Preview", "released": "2026-12-17", "eci": 160.13, "ci_low": 157.7, "ci_high": 162.71, "organization": "Mistral AI,Nvidia", "country": "United States of America,France", "open": true},
+    {"model": "Mistral 5 Nano Preview", "released": "2026-12-17", "eci": 157.43, "ci_low": 155.23, "ci_high": 159.89, "organization": "Mistral AI,Nvidia", "country": "United States of America,France", "open": true},
     {"model": "GPT-6.3 Astra", "released": "2026-12-11", "eci": 174.66, "ci_low": 170.54, "ci_high": 179.24, "organization": "OpenAI", "country": "United States of America", "open": false},
     {"model": "Muse Ember 1.1", "released": "2026-12-08", "eci": 160.28, "ci_low": 157.86, "ci_high": 162.97, "organization": "Meta AI", "country": "United States of America", "open": false},
     {"model": "Qwen4-35B-A3B", "released": "2026-12-04", "eci": 150.88, "ci_low": 148.81, "ci_high": 152.96, "organization": "Alibaba", "country": "China", "open": true},
